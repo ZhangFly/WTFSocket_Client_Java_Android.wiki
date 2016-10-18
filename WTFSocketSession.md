@@ -29,26 +29,14 @@ None
 ## Methods Summary
 
 | Modifler and Type | Method | Description |
-
 | - | - | - |
-
 | String | getFrom() | 获取自身名字 |
-
 | String | getTo() | 获取会话对象名字 |
-
 | void | sendMsg(WTFSocketMsg msg) | 发送消息 |
-
 | void | sendMsg(WTFSocketMsg msg, WTFSocketHandler handler) | 发送消息并处理 |
-
 | void | sendMsg(WTFSocketMsg msg, WTFSocketHandler handler, int timeout) | 发送消息并处理，并设置等待延时 |
-
 | void | cancelMsg(WTFSocketMsg msg) | 取消发送消息 |
-
 | void | replyMsg(WTFSocketMsg reply, WTFSocketMsg original) | 回复某条消息 |
-
 | void | setDefaultResponse(WTFSocketHandler defaultResponse) | 设置默认的消息响应 |
-
 | void | removeDefaultResponse() | 移除默认的消息响应 |
-
 | void | close() | 关闭会话 |
-
